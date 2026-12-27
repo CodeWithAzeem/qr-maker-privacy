@@ -1,52 +1,21 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Privacy Policy - QR Maker & Scaneer</title>
-    <style>
-        body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; line-height: 1.6; color: #222; max-width: 800px; margin: 0 auto; padding: 24px; background-color: #fafafa; }
-        .container { background: #fff; padding: 32px; border-radius: 12px; box-shadow: 0 2px 10px rgba(0,0,0,0.05); }
-        h1 { color: #1a73e8; border-bottom: 2px solid #e8eaed; padding-bottom: 12px; }
-        h2 { color: #202124; margin-top: 24px; }
-        p, li { color: #3c4043; }
-        ul { padding-left: 20px; }
-        .date { color: #5f6368; font-size: 0.9em; margin-bottom: 20px; }
-        .card { background: #e8f0fe; border-left: 4px solid #1a73e8; padding: 14px 18px; border-radius: 4px; margin: 16px 0; }
-    </style>
-</head>
-<body>
-<div class="container">
-    <h1>Privacy Policy</h1>
-    <p class="date"><strong>Effective Date:</strong> December 16, 2026</p>
+Privacy Policy — Scanify (com.qrmaker.qrscanner)
+Last updated: December 27, 2026
 
-    <div class="card">
-        <strong>Overview:</strong> <strong>QR Maker &amp; Scaneer</strong> is built with user privacy as a primary design principle. QR scanning, QR generation, and history storage run strictly on your local device. We do not collect, store, sell, or share any personal user information, and the app contains zero advertisements or tracking SDKs.
-    </div>
+Overview
+Scanify is a QR code and barcode scanner and generator app. We do not sell personal data, do not require an account, and do not include advertising or tracking SDKs in version 1.1.2.
 
-    <h2>1. Information We Access and How We Use It</h2>
-    <ul>
-        <li><strong>Camera Permission (android.permission.CAMERA):</strong> Required solely to capture optical video frames for detecting and reading QR codes and barcodes in real time. Camera feed data is analyzed directly in temporary device memory and is never saved, recorded, photographed, or transmitted off your device.</li>
-        <li><strong>Photo Library / Storage Access:</strong> When you choose to scan a QR code from an image or save a generated QR code image (PNG) or PDF slip, the app accesses only the specific photo selected by you or saves the file you requested.</li>
-        <li><strong>Vibration Permission (android.permission.VIBRATE):</strong> Used exclusively to deliver short haptic feedback when a barcode or QR code has been successfully scanned.</li>
-        <li><strong>Internet Access (Optional Product Barcode Lookup):</strong> When you scan a retail product barcode or book ISBN, the app may query public open product/book catalogs (such as Open Food Facts, Open Beauty/Products/Pet Facts, Open Library, Google Books, UPCitemdb, and Wikidata) over HTTPS using <strong>only the scanned barcode digits</strong> to retrieve public product specifications. No personal identifiers, device IDs, or location data are sent.</li>
-    </ul>
+Camera & Photos
+Camera permission is used only on your device to scan QR codes and barcodes in real time. No camera frames or photos are uploaded to our servers. When you choose Gallery Scan, the selected image is decoded locally on your device.
 
-    <h2>2. Data Storage &amp; Local Persistence</h2>
-    <p>All scan history, batch invoices, custom QR codes, and favorites are stored strictly within a local database (SQLite/Room) on your device. This data belongs entirely to you, and you can delete individual records or clear your entire history at any time directly through the app.</p>
+Local Notifications & Reminders
+With your permission (POST_NOTIFICATIONS on Android 13+), Scanify can schedule optional on-device daily reminder notifications (morning and night) using Android AlarmManager. These notifications are generated entirely locally on your phone—no remote push server or device token is used. You can turn Daily Reminders on or off anytime in Settings.
 
-    <h2>3. Third-Party Services, Ads &amp; Tracking</h2>
-    <p>The application does not include any third-party advertising SDKs, behavioral analytics, user profiling, or tracking libraries. We do not collect your location, browsing history, contacts, or advertising ID.</p>
+Local Storage & History
+Scan history, favorites, generated QR codes, and preferences are stored locally on your device using Android Room and DataStore. You can clear all stored history at any time in Settings.
 
-    <h2>4. External Web Links &amp; Search</h2>
-    <p>When you scan a QR code containing an external URL or tap "Search Google" / "Compare Price" on a product slip, your device's web browser opens that external page, where the privacy policy and terms of that external website apply.</p>
+Internet & Third-Party Product Lookup
+When you scan a retail product barcode, Scanify may send only the public barcode digits over HTTPS to third-party public lookup services (such as Open Food Facts, Open Beauty Facts, Open Products Facts, Open Library, Google Books, UPCitemdb, and Wikidata) to display publicly available product information. Prices are never fabricated.
 
-    <h2>5. Children's Privacy</h2>
-    <p>QR Maker &amp; Scaneer does not knowingly collect any personally identifiable information from children under the age of 13 and complies with COPPA and Google Play policies.</p>
-
-    <h2>6. Contact Us</h2>
-    <p>If you have any questions or feedback regarding this Privacy Policy, please contact the developer via email at:<br>
-    <strong>pdfaisupport@gmail.com</strong></p>
-</div>
-</body>
-</html>
+Contact
+Email: pdfaisupport@gmail.com
+Verified URL: https://codewithazeem.github.io/qr-maker-privacy/
